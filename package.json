@@ -1,0 +1,18 @@
+{
+  "name": "servicenow-ticket-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chrome and Firefox extension: ServiceNow tickets in the toolbar. Tests only; the extension itself has no build step or dependencies.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "lint:firefox": "npx --yes web-ext@8.3.0 lint",
+    "package:firefox": "npx --yes web-ext@8.3.0 build --overwrite-dest"
+  },
+  "webExt": {
+    "sourceDir": ".",
+    "artifactsDir": "dist",
+    "ignoreFiles": ["docs", "test", "dist", "node_modules", "package.json", "package-lock.json", "README.md", ".gitignore"]
+  }
+}
